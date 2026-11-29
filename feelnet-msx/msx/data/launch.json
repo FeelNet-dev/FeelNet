@@ -1,21 +1,8 @@
 {
   "name": "FeelNet TV",
-  "version": "2.0.2",
-  "type": "list",
-  "headline": "FeelNet TV",
-  "cache": false,
-  "pages": [
-    {
-      "headline": "Bem-vindo",
-      "items": [
-        {
-          "type": "button",
-          "layout": "0,0,12,2",
-          "label": "Abrir projeto FeelNet no GitHub",
-          "icon": "play-circle-outline",
-          "action": "link:https://github.com/FeelNet-dev/FeelNet"
-        }
-      ]
-    }
-  ]
+  "version": "2.0.0",
+  "parameter": "content:{PREFIX}{SERVER}/msx/data/launch.json",
+  "launcher": {
+    "icon": "play-circle-outline"
+  }
 }
